@@ -16,7 +16,7 @@ return a not-found response even though this repository already exists.
 ## Compatibility
 
 - Module ID: `fvtt-button-displacer`
-- Current version: `0.0.2`
+- Current version: `0.0.3`
 - Foundry VTT: minimum 14, verified 14
 - Required systems: none declared
 

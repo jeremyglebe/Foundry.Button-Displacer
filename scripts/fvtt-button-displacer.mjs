@@ -3245,7 +3245,7 @@ var Ms = Zo("control-configurator", () => {
 		registered: ""
 	}), s = /* @__PURE__ */ z(""), c = /* @__PURE__ */ z("registered"), l, u, d;
 	function f(e) {
-		return structuredClone(/* @__PURE__ */ I(e));
+		return JSON.parse(JSON.stringify(e));
 	}
 	let p = _a(() => new Set(i.value.map((e) => e.id))), m = _a(() => ys(e.value, t.value, r.value, n.value, p.value)), h = _a(() => new Set(m.value.map((e) => e.control.id))), g = _a(() => fs(i.value.filter((e) => !h.value.has(e.id)), o.value.discover)), _ = _a(_s), v = _a(() => a.value.filter((e) => ms(e, _.value)));
 	function y(e) {

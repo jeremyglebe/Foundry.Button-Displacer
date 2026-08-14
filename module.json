@@ -2,7 +2,7 @@
   "id": "fvtt-button-displacer",
   "title": "Drowsy's Button Displacer",
   "description": "Customize the position of various control buttons (or just replace them with Macros!) and declutter your UI.",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "authors": [
     {
       "name": "Jeremy Glebe"
@@ -27,5 +27,5 @@
   ],
   "url": "https://github.com/jeremyglebe/Foundry.Button-Displacer",
   "manifest": "https://github.com/jeremyglebe/Foundry.Button-Displacer/releases/latest/download/module.json",
-  "download": "https://github.com/jeremyglebe/Foundry.Button-Displacer/releases/download/v0.0.2/module.zip"
+  "download": "https://github.com/jeremyglebe/Foundry.Button-Displacer/releases/download/v0.0.3/module.zip"
 }
